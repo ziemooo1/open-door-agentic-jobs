@@ -1,0 +1,742 @@
+{
+  "note": "Demo data. The company and all jobs are made up.",
+  "company": {
+    "name": "Muster Personal GmbH (demo)",
+    "region": "Franconia, Germany",
+    "collectiveAgreement": "Collective agreement for temporary agency work (GVP)",
+    "email": "jobs@example.org",
+    "branches": [
+      {
+        "name": "Nuremberg branch",
+        "address": "Musterstraße 1, 90402 Nuremberg",
+        "phone": "+49 911 000000-0 (demo)",
+        "contact": "Lena Hofmann",
+        "hours": "Mon–Thu 8 am–5 pm, Fri 8 am–2 pm"
+      },
+      {
+        "name": "Bamberg branch",
+        "address": "Beispielweg 7, 96047 Bamberg",
+        "phone": "+49 951 000000-0 (demo)",
+        "contact": "Murat Yılmaz",
+        "hours": "Mon–Thu 8 am–5 pm, Fri 8 am–1 pm"
+      }
+    ],
+    "benefits": [
+      "Permanent contract: You are employed by us on an open-ended contract, also between two assignments.",
+      "Pay by collective agreement: GVP agreement for temporary agency work, plus industry supplements where they apply.",
+      "Holiday and Christmas pay: As set by the collective agreement, from your first year.",
+      "One contact person: Someone at your branch who knows you and your assignment."
+    ]
+  },
+  "updated": "2026-12-11",
+  "count": 18,
+  "jobs": [
+    {
+      "id": "10015",
+      "title": "Building electrician (m/f/d)",
+      "category": "Metal & electrical",
+      "location": "Nuremberg",
+      "shift": "No shifts (day work)",
+      "hours": "Full-time",
+      "weeklyHours": "39",
+      "pay": "from €21.50 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 5",
+      "allowances": [],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Electrical contractor for commercial buildings",
+      "start": "Immediately",
+      "summary": "Installation work in commercial buildings around Nuremberg, company van for site work.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "B1 (independent)",
+      "mustHave": [
+        "Vocational training in an electrical trade",
+        "Driving licence class B (car)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/building-electrician-nuremberg/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/building-electrician-nuremberg/?source=ai-assistant#apply",
+      "tasks": [
+        "Electrical installation in new and existing buildings",
+        "Installing distribution boards",
+        "Testing and measuring to VDE standards"
+      ],
+      "requirements": [
+        "Vocational training as an electronics technician for energy and building technology",
+        "Driving licence (class B)"
+      ],
+      "perks": [
+        "Company van for travel to sites"
+      ],
+      "payFromCents": 2150,
+      "datePosted": "2026-11-29",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10009",
+      "title": "Food packer (m/f/d)",
+      "category": "Production & assembly",
+      "location": "Bamberg",
+      "shift": "Three shifts",
+      "hours": "Full-time or part-time",
+      "weeklyHours": "20–40",
+      "pay": "from €14.70 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 1",
+      "allowances": [
+        "Night supplement"
+      ],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Industrial bakery",
+      "start": "Immediately",
+      "summary": "Packing baked goods, part-time also possible.",
+      "contact": "Murat Yılmaz, Bamberg branch",
+      "germanNeeded": "A1 (beginner)",
+      "mustHave": [
+        "Food hygiene certificate (Infection Protection Act briefing) (helps, can be discussed)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/food-packer-bamberg/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/food-packer-bamberg/?source=ai-assistant#apply",
+      "tasks": [
+        "Packing and labelling baked goods",
+        "Loading the packaging line"
+      ],
+      "requirements": [
+        "No previous experience needed",
+        "Food hygiene certificate (German Infection Protection Act briefing), or willing to get one"
+      ],
+      "perks": [
+        "Part-time possible"
+      ],
+      "payFromCents": 1470,
+      "datePosted": "2026-11-28",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10005",
+      "title": "Goods-in warehouse worker (m/f/d)",
+      "category": "Warehouse & logistics",
+      "location": "Fürth",
+      "shift": "Permanent nights",
+      "hours": "Full-time",
+      "weeklyHours": "37.5",
+      "pay": "from €17.00 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 3",
+      "allowances": [
+        "Night supplement"
+      ],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Distribution centre of a food retailer",
+      "start": "Immediately",
+      "summary": "Permanent nights, Sun–Thu 10 pm–6 am, with night supplement.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A2 (basic)",
+      "mustHave": [
+        "Warehouse or logistics (helps, can be discussed)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/goods-in-warehouse-worker-fuerth/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/goods-in-warehouse-worker-fuerth/?source=ai-assistant#apply",
+      "tasks": [
+        "Receiving and checking incoming goods",
+        "Booking goods into the warehouse management system",
+        "Putting goods away with an electric pallet truck"
+      ],
+      "requirements": [
+        "Warehouse experience",
+        "Forklift licence is a plus, not a must"
+      ],
+      "perks": [
+        "Free parking"
+      ],
+      "payFromCents": 1700,
+      "datePosted": "2026-11-27",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10003",
+      "title": "Warehouse assistant (m/f/d)",
+      "category": "Warehouse & logistics",
+      "location": "Nuremberg",
+      "shift": "Two shifts (early/late)",
+      "hours": "Full-time",
+      "weeklyHours": "38.5",
+      "pay": "from €14.80 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 1",
+      "allowances": [
+        "Late-shift allowance"
+      ],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Spare-parts warehouse of an automotive supplier",
+      "start": "Immediately",
+      "summary": "No experience needed, training on site.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A1 (beginner)",
+      "mustHave": [],
+      "url": "https://muster-personal.talara-studios.de/jobs/warehouse-assistant-nuremberg/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/warehouse-assistant-nuremberg/?source=ai-assistant#apply",
+      "tasks": [
+        "Picking spare parts by order",
+        "Packing and labelling shipments",
+        "Keeping the warehouse area clean and tidy"
+      ],
+      "requirements": [
+        "No previous experience needed",
+        "Reliable and punctual"
+      ],
+      "perks": [
+        "Training by experienced colleagues"
+      ],
+      "payFromCents": 1480,
+      "datePosted": "2026-11-26",
+      "validThrough": "2027-01-31"
+    },
+    {
+      "id": "10018",
+      "title": "Part-time receptionist (m/f/d)",
+      "category": "Office & administration",
+      "location": "Erlangen",
+      "shift": "No shifts (day work)",
+      "hours": "Part-time",
+      "weeklyHours": "20",
+      "pay": "from €15.80 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 2",
+      "allowances": [],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Office building of a software company",
+      "start": "From December 7, 2026",
+      "summary": "Reception and visitor registration, mornings Mon–Fri.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "B2 (good)",
+      "mustHave": [],
+      "url": "https://muster-personal.talara-studios.de/jobs/part-time-receptionist-erlangen/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/part-time-receptionist-erlangen/?source=ai-assistant#apply",
+      "tasks": [
+        "Welcoming and registering visitors",
+        "Accepting post and parcels",
+        "Keeping the visitor calendar up to date"
+      ],
+      "requirements": [
+        "Friendly manner",
+        "Good German and English"
+      ],
+      "perks": [
+        "Fixed morning hours"
+      ],
+      "payFromCents": 1580,
+      "datePosted": "2026-11-26",
+      "validThrough": "2027-01-31"
+    },
+    {
+      "id": "10007",
+      "title": "Machine operator (m/f/d)",
+      "category": "Production & assembly",
+      "location": "Herzogenaurach",
+      "shift": "Two shifts (early/late)",
+      "hours": "Full-time",
+      "weeklyHours": "35",
+      "pay": "from €16.80 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 3",
+      "allowances": [
+        "Metal and electrical industry supplement"
+      ],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Supplier of rolling bearings",
+      "start": "Immediately",
+      "summary": "Operating grinding machines on early and late shifts.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A2 (basic)",
+      "mustHave": [
+        "Operating production machines or Production or assembly line (helps, can be discussed)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/machine-operator-herzogenaurach/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/machine-operator-herzogenaurach/?source=ai-assistant#apply",
+      "tasks": [
+        "Operating and loading grinding machines",
+        "Measuring parts against drawings",
+        "Fixing minor faults yourself"
+      ],
+      "requirements": [
+        "Experience with production machines",
+        "Able to use a caliper"
+      ],
+      "perks": [
+        "Canteen on site",
+        "Company bus from Erlangen"
+      ],
+      "payFromCents": 1680,
+      "datePosted": "2026-11-25",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10017",
+      "title": "Order processing clerk (m/f/d)",
+      "category": "Office & administration",
+      "location": "Nuremberg",
+      "shift": "No shifts (day work)",
+      "hours": "Full-time or part-time",
+      "weeklyHours": "25–40",
+      "pay": "from €18.00 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 4",
+      "allowances": [],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Sanitary technology wholesaler",
+      "start": "Immediately",
+      "summary": "Entering orders and looking after customers, part-time also possible.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "C1 (very good)",
+      "mustHave": [
+        "Commercial vocational training (office, business)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/order-processing-clerk-nuremberg/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/order-processing-clerk-nuremberg/?source=ai-assistant#apply",
+      "tasks": [
+        "Entering and processing customer orders in SAP",
+        "Answering phone queries about delivery dates",
+        "Handling complaints"
+      ],
+      "requirements": [
+        "Commercial vocational training",
+        "SAP experience is a plus",
+        "Very good German"
+      ],
+      "perks": [
+        "One day a week working from home after training"
+      ],
+      "payFromCents": 1800,
+      "datePosted": "2026-11-25",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10001",
+      "title": "Forklift driver (m/f/d)",
+      "category": "Warehouse & logistics",
+      "location": "Fürth",
+      "shift": "No shifts (day work)",
+      "hours": "Full-time",
+      "weeklyHours": "40",
+      "pay": "from €16.50 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 3",
+      "allowances": [],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Logistics centre of a beverage wholesaler",
+      "start": "Immediately",
+      "summary": "Loading and unloading trucks on day work, Mon–Fri 7 am–3:30 pm.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A2 (basic)",
+      "mustHave": [
+        "Forklift licence",
+        "Warehouse or logistics (helps, can be discussed)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/forklift-driver-fuerth/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/forklift-driver-fuerth/?source=ai-assistant#apply",
+      "tasks": [
+        "Loading and unloading trucks with a counterbalance forklift",
+        "Putting away and picking goods in high-bay racking",
+        "Checking incoming goods with a handheld scanner"
+      ],
+      "requirements": [
+        "Forklift licence",
+        "First experience as a forklift driver",
+        "German for safety briefings (A2 is enough)"
+      ],
+      "perks": [
+        "Free parking",
+        "Work clothing provided"
+      ],
+      "payFromCents": 1650,
+      "datePosted": "2026-11-24",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10014",
+      "title": "CNC milling machinist (m/f/d)",
+      "category": "Metal & electrical",
+      "location": "Fürth",
+      "shift": "Two shifts (early/late)",
+      "hours": "Full-time",
+      "weeklyHours": "35",
+      "pay": "from €20.00 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 5",
+      "allowances": [
+        "Metal and electrical industry supplement",
+        "Late-shift allowance"
+      ],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Contract manufacturer of precision parts",
+      "start": "From January 4, 2027",
+      "summary": "Setting up and running CNC milling machines (Heidenhain).",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "B1 (independent)",
+      "mustHave": [
+        "Vocational training in a metal trade (e.g. industrial mechanic, machinist)",
+        "Operating production machines (helps, can be discussed)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/cnc-milling-machinist-fuerth/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/cnc-milling-machinist-fuerth/?source=ai-assistant#apply",
+      "tasks": [
+        "Setting up and operating CNC milling machines",
+        "Adapting programs (Heidenhain)",
+        "First-article inspection"
+      ],
+      "requirements": [
+        "Vocational training as a cutting machine operator or similar",
+        "Experience with Heidenhain controls"
+      ],
+      "perks": [],
+      "payFromCents": 2000,
+      "datePosted": "2026-11-24",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10012",
+      "title": "Industrial mechanic (m/f/d)",
+      "category": "Metal & electrical",
+      "location": "Nuremberg",
+      "shift": "Two shifts (early/late)",
+      "hours": "Full-time",
+      "weeklyHours": "35",
+      "pay": "from €21.00 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 5",
+      "allowances": [
+        "Metal and electrical industry supplement",
+        "Late-shift allowance"
+      ],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Drive technology manufacturer",
+      "start": "Immediately",
+      "summary": "Maintaining production lines, early and late shifts.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "B1 (independent)",
+      "mustHave": [
+        "Vocational training in a metal trade (e.g. industrial mechanic, machinist)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/industrial-mechanic-nuremberg/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/industrial-mechanic-nuremberg/?source=ai-assistant#apply",
+      "tasks": [
+        "Maintaining and repairing production lines",
+        "Replacing wear parts",
+        "Helping with conversions"
+      ],
+      "requirements": [
+        "Vocational training as an industrial mechanic or similar",
+        "Experience with hydraulics and pneumatics"
+      ],
+      "perks": [
+        "Canteen on site"
+      ],
+      "payFromCents": 2100,
+      "datePosted": "2026-11-23",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10006",
+      "title": "Production assistant (m/f/d)",
+      "category": "Production & assembly",
+      "location": "Erlangen",
+      "shift": "Three shifts",
+      "hours": "Full-time",
+      "weeklyHours": "35",
+      "pay": "from €15.00 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 1",
+      "allowances": [
+        "Metal and electrical industry supplement",
+        "Night supplement"
+      ],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Medical technology manufacturer",
+      "start": "Immediately",
+      "summary": "Clean-room assembly, 35-hour week with industry supplement.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A1 (beginner)",
+      "mustHave": [],
+      "url": "https://muster-personal.talara-studios.de/jobs/production-assistant-erlangen/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/production-assistant-erlangen/?source=ai-assistant#apply",
+      "tasks": [
+        "Assembling components in the clean room",
+        "Visual inspection and documentation",
+        "Loading machines"
+      ],
+      "requirements": [
+        "Dexterity and precise work",
+        "Willing to work three shifts"
+      ],
+      "perks": [
+        "Canteen on site"
+      ],
+      "payFromCents": 1500,
+      "datePosted": "2026-11-22",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10010",
+      "title": "Electrical assembly assistant (m/f/d)",
+      "category": "Production & assembly",
+      "location": "Bamberg",
+      "shift": "No shifts (day work)",
+      "hours": "Full-time",
+      "weeklyHours": "38",
+      "pay": "from €15.50 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 2",
+      "allowances": [
+        "Metal and electrical industry supplement"
+      ],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Control cabinet manufacturer",
+      "start": "Immediately",
+      "summary": "Wiring control cabinets on day work.",
+      "contact": "Murat Yılmaz, Bamberg branch",
+      "germanNeeded": "A1 (beginner)",
+      "mustHave": [],
+      "url": "https://muster-personal.talara-studios.de/jobs/electrical-assembly-assistant-bamberg/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/electrical-assembly-assistant-bamberg/?source=ai-assistant#apply",
+      "tasks": [
+        "Pre-assembly and wiring to plan",
+        "Labelling and bundling cables"
+      ],
+      "requirements": [
+        "Good with your hands",
+        "Experience in electrical assembly is a plus"
+      ],
+      "perks": [
+        "Flexitime on day work"
+      ],
+      "payFromCents": 1550,
+      "datePosted": "2026-11-21",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10002",
+      "title": "Forklift driver (m/f/d) at the port",
+      "category": "Warehouse & logistics",
+      "location": "Nuremberg",
+      "shift": "Two shifts (early/late)",
+      "hours": "Full-time",
+      "weeklyHours": "40",
+      "pay": "from €16.20 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 3",
+      "allowances": [
+        "Late-shift allowance"
+      ],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Freight forwarder's warehouse at the Port of Nuremberg",
+      "start": "Immediately",
+      "summary": "Handling pallets on alternating early and late shifts.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A2 (basic)",
+      "mustHave": [
+        "Forklift licence"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/forklift-driver-nuremberg-port/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/forklift-driver-nuremberg-port/?source=ai-assistant#apply",
+      "tasks": [
+        "Moving pallets between trucks, warehouse and rail",
+        "Operating counterbalance and side-loader forklifts",
+        "Visual checks of load securing"
+      ],
+      "requirements": [
+        "Forklift licence",
+        "Willing to work early and late shifts"
+      ],
+      "perks": [
+        "Good bus and train connections"
+      ],
+      "payFromCents": 1620,
+      "datePosted": "2026-11-20",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10016",
+      "title": "HGV driver, class CE, local routes (m/f/d)",
+      "category": "Drivers & transport",
+      "location": "Schwabach",
+      "shift": "Two shifts (early/late)",
+      "hours": "Full-time",
+      "weeklyHours": "40",
+      "pay": "from €18.50 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 4",
+      "allowances": [],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Building materials merchant with its own fleet",
+      "start": "Immediately",
+      "summary": "Local deliveries around Nuremberg, home every evening.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A2 (basic)",
+      "mustHave": [
+        "HGV licence CE with Code 95",
+        "Digital tachograph driver card"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/hgv-driver-ce-schwabach/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/hgv-driver-ce-schwabach/?source=ai-assistant#apply",
+      "tasks": [
+        "Delivering to building sites and DIY stores on local routes",
+        "Loading and unloading with a truck-mounted crane",
+        "Securing loads"
+      ],
+      "requirements": [
+        "CE driving licence with Code 95",
+        "Driver card",
+        "Crane operator certificate is a plus"
+      ],
+      "perks": [
+        "No overnight stays"
+      ],
+      "payFromCents": 1850,
+      "datePosted": "2026-11-20",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10008",
+      "title": "Quality inspector (m/f/d)",
+      "category": "Production & assembly",
+      "location": "Herzogenaurach",
+      "shift": "Two shifts (early/late)",
+      "hours": "Full-time",
+      "weeklyHours": "35",
+      "pay": "from €17.20 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 4",
+      "allowances": [
+        "Metal and electrical industry supplement"
+      ],
+      "directHire": "Direct hire by the client possible",
+      "assignment": "Supplier of rolling bearings",
+      "start": "From December 14, 2026",
+      "summary": "Inspecting parts with measuring tools, early and late shifts.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "B1 (independent)",
+      "mustHave": [
+        "Other technical vocational training or Vocational training in a metal trade (e.g. industrial mechanic, machinist) or Vocational training in an electrical trade or Quality control"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/quality-inspector-herzogenaurach/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/quality-inspector-herzogenaurach/?source=ai-assistant#apply",
+      "tasks": [
+        "Inspecting parts with measuring tools",
+        "Documenting inspection results",
+        "Sorting out and reporting faulty parts"
+      ],
+      "requirements": [
+        "Completed technical vocational training or experience in quality control",
+        "Able to read technical drawings"
+      ],
+      "perks": [
+        "Canteen on site"
+      ],
+      "payFromCents": 1720,
+      "datePosted": "2026-11-19",
+      "validThrough": "2027-01-31"
+    },
+    {
+      "id": "10004",
+      "title": "Order picker (m/f/d)",
+      "category": "Warehouse & logistics",
+      "location": "Schwabach",
+      "shift": "Three shifts",
+      "hours": "Full-time",
+      "weeklyHours": "40",
+      "pay": "from €15.20 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 2",
+      "allowances": [
+        "Night supplement",
+        "Sunday supplement"
+      ],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Central warehouse of an online retailer",
+      "start": "From January 4, 2027",
+      "summary": "Picking with pick-by-voice, supplements for nights and Sundays.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "B1 (independent)",
+      "mustHave": [],
+      "url": "https://muster-personal.talara-studios.de/jobs/order-picker-schwabach/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/order-picker-schwabach/?source=ai-assistant#apply",
+      "tasks": [
+        "Picking with a pick-by-voice system",
+        "Putting together parcels for shipping"
+      ],
+      "requirements": [
+        "Willing to work three shifts",
+        "Good German for the voice system (B1)"
+      ],
+      "perks": [
+        "Company bus from Schwabach station"
+      ],
+      "payFromCents": 1520,
+      "datePosted": "2026-11-18",
+      "validThrough": "2027-01-15"
+    },
+    {
+      "id": "10011",
+      "title": "Industrial electrician (m/f/d)",
+      "category": "Metal & electrical",
+      "location": "Erlangen",
+      "shift": "No shifts (day work)",
+      "hours": "Full-time",
+      "weeklyHours": "35",
+      "pay": "from €22.50 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 6",
+      "allowances": [
+        "Metal and electrical industry supplement"
+      ],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Research and production site of a technology group",
+      "start": "Immediately",
+      "summary": "Maintenance and troubleshooting on production systems, day work.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "B1 (independent)",
+      "mustHave": [
+        "Vocational training in an electrical trade"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/industrial-electrician-erlangen/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/industrial-electrician-erlangen/?source=ai-assistant#apply",
+      "tasks": [
+        "Maintaining and repairing electrical systems",
+        "Troubleshooting PLC-controlled machines",
+        "Inspections under DGUV V3"
+      ],
+      "requirements": [
+        "Vocational training as an electronics technician or mechatronics technician",
+        "Basic PLC skills (Siemens S7)"
+      ],
+      "perks": [
+        "Further training to qualified electrician possible"
+      ],
+      "payFromCents": 2250,
+      "datePosted": "2026-11-17",
+      "validThrough": "2027-02-28"
+    },
+    {
+      "id": "10013",
+      "title": "MAG welder (m/f/d)",
+      "category": "Metal & electrical",
+      "location": "Ansbach",
+      "shift": "No shifts (day work)",
+      "hours": "Full-time",
+      "weeklyHours": "39",
+      "pay": "from €19.50 per hour",
+      "payBasis": "Collective agreement for temporary agency work (GVP), pay grade EG 4",
+      "allowances": [
+        "Metal and electrical industry supplement"
+      ],
+      "directHire": "Client plans to hire you directly",
+      "assignment": "Steel construction company",
+      "start": "Immediately",
+      "summary": "MAG welding of steel structures on day work.",
+      "contact": "Lena Hofmann, Nuremberg branch",
+      "germanNeeded": "A2 (basic)",
+      "mustHave": [
+        "MAG welder qualification (135/136)"
+      ],
+      "url": "https://muster-personal.talara-studios.de/jobs/mag-welder-ansbach/",
+      "applyUrl": "https://muster-personal.talara-studios.de/jobs/mag-welder-ansbach/?source=ai-assistant#apply",
+      "tasks": [
+        "MAG welding of assemblies to drawing",
+        "Tacking and straightening parts"
+      ],
+      "requirements": [
+        "Valid MAG welder qualification (135/136)",
+        "Able to read technical drawings"
+      ],
+      "perks": [
+        "Qualification renewal paid for"
+      ],
+      "payFromCents": 1950,
+      "datePosted": "2026-11-16",
+      "validThrough": "2027-01-31"
+    }
+  ]
+}

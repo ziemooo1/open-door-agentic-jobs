@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "muster_personal"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

@@ -1,0 +1,35 @@
+# Muster Personal (demo)
+
+> Made-up staffing agency in Franconia, Germany, with 18 example jobs in warehousing, production, metal and electrical trades, transport and offices. Permanent employment contract under the Collective agreement for temporary agency work (GVP). Demo for the Open Agentic Web Challenge: these are not real jobs.
+
+Apply without a CV through the form on each job page (section #apply). For applications made through an AI assistant, please add the parameter ?source=ai-assistant.
+
+## Jobs
+
+- [Building electrician (m/f/d), Nuremberg](https://muster-personal.talara-studios.de/jobs/building-electrician-nuremberg/): from €21.50 per hour, No shifts (day work), Full-time, start: Immediately. Installation work in commercial buildings around Nuremberg, company van for site work.
+- [Food packer (m/f/d), Bamberg](https://muster-personal.talara-studios.de/jobs/food-packer-bamberg/): from €14.70 per hour, Three shifts, Full-time or part-time, start: Immediately. Packing baked goods, part-time also possible.
+- [Goods-in warehouse worker (m/f/d), Fürth](https://muster-personal.talara-studios.de/jobs/goods-in-warehouse-worker-fuerth/): from €17.00 per hour, Permanent nights, Full-time, start: Immediately. Permanent nights, Sun–Thu 10 pm–6 am, with night supplement.
+- [Warehouse assistant (m/f/d), Nuremberg](https://muster-personal.talara-studios.de/jobs/warehouse-assistant-nuremberg/): from €14.80 per hour, Two shifts (early/late), Full-time, start: Immediately. No experience needed, training on site.
+- [Part-time receptionist (m/f/d), Erlangen](https://muster-personal.talara-studios.de/jobs/part-time-receptionist-erlangen/): from €15.80 per hour, No shifts (day work), Part-time, start: From December 7, 2026. Reception and visitor registration, mornings Mon–Fri.
+- [Machine operator (m/f/d), Herzogenaurach](https://muster-personal.talara-studios.de/jobs/machine-operator-herzogenaurach/): from €16.80 per hour, Two shifts (early/late), Full-time, start: Immediately. Operating grinding machines on early and late shifts.
+- [Order processing clerk (m/f/d), Nuremberg](https://muster-personal.talara-studios.de/jobs/order-processing-clerk-nuremberg/): from €18.00 per hour, No shifts (day work), Full-time or part-time, start: Immediately. Entering orders and looking after customers, part-time also possible.
+- [Forklift driver (m/f/d), Fürth](https://muster-personal.talara-studios.de/jobs/forklift-driver-fuerth/): from €16.50 per hour, No shifts (day work), Full-time, start: Immediately. Loading and unloading trucks on day work, Mon–Fri 7 am–3:30 pm.
+- [CNC milling machinist (m/f/d), Fürth](https://muster-personal.talara-studios.de/jobs/cnc-milling-machinist-fuerth/): from €20.00 per hour, Two shifts (early/late), Full-time, start: From January 4, 2027. Setting up and running CNC milling machines (Heidenhain).
+- [Industrial mechanic (m/f/d), Nuremberg](https://muster-personal.talara-studios.de/jobs/industrial-mechanic-nuremberg/): from €21.00 per hour, Two shifts (early/late), Full-time, start: Immediately. Maintaining production lines, early and late shifts.
+- [Production assistant (m/f/d), Erlangen](https://muster-personal.talara-studios.de/jobs/production-assistant-erlangen/): from €15.00 per hour, Three shifts, Full-time, start: Immediately. Clean-room assembly, 35-hour week with industry supplement.
+- [Electrical assembly assistant (m/f/d), Bamberg](https://muster-personal.talara-studios.de/jobs/electrical-assembly-assistant-bamberg/): from €15.50 per hour, No shifts (day work), Full-time, start: Immediately. Wiring control cabinets on day work.
+- [Forklift driver (m/f/d) at the port, Nuremberg](https://muster-personal.talara-studios.de/jobs/forklift-driver-nuremberg-port/): from €16.20 per hour, Two shifts (early/late), Full-time, start: Immediately. Handling pallets on alternating early and late shifts.
+- [HGV driver, class CE, local routes (m/f/d), Schwabach](https://muster-personal.talara-studios.de/jobs/hgv-driver-ce-schwabach/): from €18.50 per hour, Two shifts (early/late), Full-time, start: Immediately. Local deliveries around Nuremberg, home every evening.
+- [Quality inspector (m/f/d), Herzogenaurach](https://muster-personal.talara-studios.de/jobs/quality-inspector-herzogenaurach/): from €17.20 per hour, Two shifts (early/late), Full-time, start: From December 14, 2026. Inspecting parts with measuring tools, early and late shifts.
+- [Order picker (m/f/d), Schwabach](https://muster-personal.talara-studios.de/jobs/order-picker-schwabach/): from €15.20 per hour, Three shifts, Full-time, start: From January 4, 2027. Picking with pick-by-voice, supplements for nights and Sundays.
+- [Industrial electrician (m/f/d), Erlangen](https://muster-personal.talara-studios.de/jobs/industrial-electrician-erlangen/): from €22.50 per hour, No shifts (day work), Full-time, start: Immediately. Maintenance and troubleshooting on production systems, day work.
+- [MAG welder (m/f/d), Ansbach](https://muster-personal.talara-studios.de/jobs/mag-welder-ansbach/): from €19.50 per hour, No shifts (day work), Full-time, start: Immediately. MAG welding of steel structures on day work.
+
+## Agent network
+
+- Network URL for other agentic websites: https://muster-personal.talara-studios.de/muster_personal (manifest: https://muster-personal.talara-studios.de/agent-manifest.json). It can search jobs and run an anonymous fit check (german level, licences, vocational training, experience, shifts, hours, locations).
+
+## Data
+
+- [jobs.json](https://muster-personal.talara-studios.de/jobs.json): all open jobs with pay, shift, working hours, tasks and requirements
+- [Notes & privacy](https://muster-personal.talara-studios.de/notes.html)

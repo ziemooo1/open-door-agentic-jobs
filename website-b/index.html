@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Door Job Counselling (demo): find work in Franconia, in your language</title>
+  <meta name="description" content="Demo for the Open Agentic Web Challenge. A job counselling assistant that speaks your language and asks employers' assistants which jobs fit you, without passing on your name.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <p class="demo-bar">Demo: Open Door and Muster Personal are made up, and so are all jobs. Nothing is sent to a real employer.</p>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Open Door Job Counselling, home">
+        <img src="favicon.svg" alt="" width="34" height="34">
+        <span>Open Door <small>Job Counselling</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#employers">Employers</a>
+        <a href="#office">Visit us</a>
+      </nav>
+      <a class="button button-small" href="#assistant">Start the chat</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="hello" aria-label="Hello, in several languages">
+            <span lang="uk">Привіт</span>
+            <span lang="ar" dir="rtl">مرحبا</span>
+            <span lang="tr">Merhaba</span>
+            <span lang="ro">Bună</span>
+            <span lang="en">Hello</span>
+          </p>
+          <h1 id="hero-title">Find work in Franconia, <em>in your language.</em></h1>
+          <p class="hero-lead">Tell our assistant what you can do, in any language. It asks employers which of their jobs fit you and explains the answer in your words. Your name and phone number stay with you until you decide to apply.</p>
+          <div class="hero-actions">
+            <a class="button" href="#assistant">Start the chat</a>
+            <a class="text-link" href="#how">How your data is protected</a>
+          </div>
+        </div>
+        <figure class="hero-card" aria-label="What happens when you ask">
+          <div class="bubble bubble-you" lang="uk">Я працювала на складі, маю посвідчення водія навантажувача. Німецька A2, лише денні зміни.</div>
+          <div class="consent-mock">
+            <p class="consent-mock-title">Ask Muster Personal on your behalf?</p>
+            <p class="consent-mock-text">“German A2, forklift licence, warehouse experience, day shifts only”</p>
+            <p class="consent-mock-note">No name · no phone · no address</p>
+          </div>
+          <div class="bubble bubble-bot" lang="uk">2 вакансії підходять: водій навантажувача у Фюрті (денна робота, від €16.50/год) …</div>
+          <figcaption>A real exchange looks like this: you agree before anyone is asked.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="how" class="section" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Three steps, and you stay in charge</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3>Say what you can do</h3>
+            <p>Write or paste in your own language: the work you have done, your licences, your German, when you can work. No CV needed.</p>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3>You decide who is asked</h3>
+            <p>Before an employer is contacted, a card shows exactly what will be sent. It never contains your name, phone, address or where you come from.</p>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3>Understand the answer, then apply</h3>
+            <p>You see which jobs fit, why, and what is missing, in your language. You apply on the employer's own page, with your details, when you are ready.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="assistant" class="section section-tinted assistant" aria-labelledby="assistant-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Open agentic web</p>
+          <h2 id="assistant-heading">Talk to the Open Door assistant</h2>
+          <p class="lead">It runs in your browser, on the AI provider and key you choose below. Try one of these, or write your own:</p>
+        </div>
+        <ul class="samples" aria-label="Example messages">
+          <li><button type="button" class="sample" lang="uk" data-prompt="Я працювала на складі, маю посвідчення водія навантажувача. Німецька A2. Можу працювати лише вдень, у Фюрті або Нюрнберзі. Яка робота мені підходить?"><span class="sample-lang">Українська</span>Я працювала на складі, маю посвідчення водія навантажувача …</button></li>
+          <li><button type="button" class="sample" lang="ar" dir="rtl" data-prompt="عملت في مصنع على خط الإنتاج. لغتي الألمانية A1. أستطيع العمل بنظام الورديات في نورنبرغ أو إرلانغن. ما الوظائف المناسبة لي؟"><span class="sample-lang">العربية</span>عملت في مصنع على خط الإنتاج. لغتي الألمانية A1 …</button></li>
+          <li><button type="button" class="sample" lang="tr" data-prompt="Elektrikçi olarak meslek eğitimim var, Almancam B1. Sadece gündüz çalışabilirim. Bana uygun iş var mı?"><span class="sample-lang">Türkçe</span>Elektrikçi olarak meslek eğitimim var, Almancam B1 …</button></li>
+          <li><button type="button" class="sample" lang="en" data-prompt="Can you help me with my residence permit?"><span class="sample-lang">English</span>Can you help me with my residence permit?</button></li>
+        </ul>
+        <p class="assistant-note">Your messages go to the AI provider you choose in the settings below. Before another website is asked, a card shows what would be sent, and you decide.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still visit or call us.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="employers" class="section" aria-labelledby="employers-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Who we can ask</p>
+          <h2 id="employers-title">Employers with their own assistant</h2>
+          <p class="lead">These employers publish an agent that our assistant may ask, with your consent. They see only the anonymous request.</p>
+        </div>
+        <ul id="partners" class="partner-list">
+          <li class="partner">
+            <div>
+              <h3>Muster Personal</h3>
+              <p>Staffing agency in Franconia: warehousing, production, metal and electrical trades, drivers, offices. 18 open jobs, permanent contracts under the collective agreement.</p>
+            </div>
+            <a class="text-link" data-partner="muster_personal" href="https://muster-personal.talara-studios.de/">Visit their careers site</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="office" class="section section-tinted" aria-labelledby="office-title">
+      <div class="wrap office-grid">
+        <div>
+          <p class="eyebrow">Visit us</p>
+          <h2 id="office-title">Some questions need a person</h2>
+          <p>The assistant helps with finding jobs. For residence and work permits, recognition of your qualifications, German courses or help with an application, talk to one of our counsellors. It is free.</p>
+        </div>
+        <div id="office-details" class="office-card">
+          <h3>Open Door Job Counselling (demo)</h3>
+          <p>Beispielplatz 3, 90403 Nuremberg</p>
+          <p>Open: Mon–Thu 9 am–4 pm, Fri 9 am–12 pm. Walk in, or book an appointment by phone.</p>
+          <p>Phone: +49 911 000000-9 (demo)</p>
+          <p>Counselling in German, English, Ukrainian, Arabic, Turkish and Romanian.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Open Door Job Counselling is a made-up counselling service, built for the Open Agentic Web Challenge. It shows how two independent websites' agents can work together for a job seeker without sharing personal data.</p>
+      <ul>
+        <li><a href="agent-manifest.json">Agent manifest</a></li>
+        <li><a href="open_door.network.json">Agent network (JSON)</a></li>
+        <li><a href="https://github.com/cognizant-ai-labs/agentic-web">Open Agentic Web specification</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script type="module" src="site.js"></script>
+</body>
+</html>

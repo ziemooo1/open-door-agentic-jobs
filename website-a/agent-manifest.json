@@ -1,0 +1,81 @@
+{
+  "brand": "Muster Personal Assistant",
+  "networks": [
+    {
+      "name": "muster_personal",
+      "front_man": "muster_personal_assistant",
+      "hocon": "./muster_personal.network.json",
+      "description": "Ask about open jobs at Muster Personal in Franconia, and find out which jobs fit what you bring, without giving your name.",
+      "tags": [
+        "agentified-website",
+        "jobs",
+        "recruiting",
+        "fit-check"
+      ],
+      "sample_queries": [
+        "I have a forklift licence, A2 German and can only work days. Which jobs fit me?",
+        "Show me all part-time jobs on the page.",
+        "How do I reach the Bamberg branch, and when is it open?",
+        "Can you book me a job interview for tomorrow?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "muster_personal",
+    "front_man": "muster_personal_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0f4a52"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "muster_personal",
+        "front_man": "muster_personal_assistant",
+        "aliases": [
+          "muster_personal",
+          "muster_personal_assistant"
+        ],
+        "url": "muster_personal"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_job_board",
+      "search_jobs",
+      "show_jobs",
+      "check_fit"
+    ]
+  }
+}

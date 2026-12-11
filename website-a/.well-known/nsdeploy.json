@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "muster_personal",
+      "front_man": "muster_personal_assistant",
+      "aliases": [
+        "muster_personal",
+        "muster_personal_assistant"
+      ],
+      "url": "muster_personal"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

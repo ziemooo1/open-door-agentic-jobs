@@ -1,0 +1,17 @@
+{
+  "name": "open-door-agentic-jobs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "configure:local": "node tools/configure.mjs local",
+    "configure:production": "node tools/configure.mjs production",
+    "build:network": "node vendor-agentic-web/skills/agentify-website/scripts/build_network.mjs website-a/muster_personal.hocon --manifest website-a/agent-manifest.json && node vendor-agentic-web/skills/agentify-website/scripts/build_network.mjs website-b/open_door.hocon --manifest website-b/agent-manifest.json",
+    "check:network": "node vendor-agentic-web/skills/agentify-website/scripts/build_network.mjs website-a/muster_personal.hocon --manifest website-a/agent-manifest.json --check && node vendor-agentic-web/skills/agentify-website/scripts/build_network.mjs website-b/open_door.hocon --manifest website-b/agent-manifest.json --check",
+    "serve:a": "node vendor-agentic-web/skills/agentify-website/scripts/serve_site.mjs website-a --port 8090 --open-as 127.0.0.1",
+    "serve:b": "node vendor-agentic-web/skills/agentify-website/scripts/serve_site.mjs website-b --port 8091 --open-as localhost",
+    "check:partner:local": "node vendor-agentic-web/skills/agentify-website/scripts/check_partner.mjs http://127.0.0.1:8090/muster_personal --origin http://localhost:8091",
+    "check:partner:production": "node vendor-agentic-web/skills/agentify-website/scripts/check_partner.mjs https://muster-personal.talara-studios.de/muster_personal --origin https://opendoor.talara-studios.de && node vendor-agentic-web/skills/agentify-website/scripts/check_partner.mjs https://opendoor.talara-studios.de/open_door",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "description": "Open Agentic Web Challenge: a job counselling site and a staffing agency careers site whose agents work together for job seekers, without sharing personal data."
+}

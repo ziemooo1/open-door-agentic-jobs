@@ -1,0 +1,7 @@
+vendor-agentic-web/
+node_modules/
+.DS_Store
+.env
+.env.*
+# Earlier prototype (chat assistant "Mia" with its own server). Not part of the submission.
+agent/

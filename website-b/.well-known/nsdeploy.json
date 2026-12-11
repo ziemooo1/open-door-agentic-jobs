@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "open_door",
+      "front_man": "open_door_assistant",
+      "aliases": [
+        "open_door",
+        "open_door_assistant"
+      ],
+      "url": "open_door"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

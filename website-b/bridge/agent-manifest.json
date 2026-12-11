@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "open_door"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "brand": "Open Door Assistant",
+  "networks": [
+    {
+      "name": "open_door",
+      "front_man": "open_door_assistant",
+      "hocon": "./open_door.network.json",
+      "description": "Tell Open Door, in any language, what work you can do. With your OK, it asks employers' assistants which jobs fit you, without passing on your name or contact details.",
+      "tags": [
+        "agentified-website",
+        "jobs",
+        "job-counselling",
+        "multilingual",
+        "privacy"
+      ],
+      "sample_queries": [
+        "Я працювала на складі, маю посвідчення водія навантажувача. Німецька A2, лише денні зміни. Яка робота мені підходить?",
+        "I trained as an electrician and have B1 German. I can only work days. Which jobs fit me?",
+        "When is your office open, and can I just walk in?",
+        "Can you help me with my residence permit?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://muster-personal.talara-studios.de"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and the listed partner sites only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "open_door",
+    "front_man": "open_door_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#9a3b1f"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "open_door",
+        "front_man": "open_door_assistant",
+        "aliases": [
+          "open_door",
+          "open_door_assistant"
+        ],
+        "url": "open_door"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_office_info"
+    ]
+  }
+}

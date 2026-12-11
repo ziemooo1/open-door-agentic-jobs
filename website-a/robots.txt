@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muster-personal.talara-studios.de/sitemap.xml
