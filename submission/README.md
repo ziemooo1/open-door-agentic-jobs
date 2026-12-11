@@ -14,7 +14,8 @@ Noch offen:
 - [x] DNS: A-Records `muster-personal` und `opendoor` → 78.47.104.209 (Hetzner Console)
 - [x] HTTPS mit certbot
 - [x] `npm run check:partner:production` (beide Richtungen OK)
-- [ ] Ein echtes Gespräch mit eigenem Schlüssel auf Open Door (ukrainisches Beispiel), Screenshots in `screenshots/`
+- [x] Screenshots der Seiten in `screenshots/` (01–04)
+- [ ] Ein echtes Gespräch mit eigenem Schlüssel auf Open Door (ukrainisches Beispiel), davon noch Screenshots der Zustimmungskarte und der Antwort
 - [ ] Repo öffentlich stellen: `gh repo edit ziemooo1/open-door-agentic-jobs --visibility public --accept-visibility-change-consequences`
 - [ ] Video unter 2 Minuten, eigene Stimme (Ablauf unten)
 - [ ] Devpost-Text aus `devpost.md` einfügen
