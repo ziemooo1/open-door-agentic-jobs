@@ -7,13 +7,13 @@
 | Zwei Agenten mit internem Aufruf | Open Door: `open_door_assistant` → `profile_builder` | fertig |
 | Fundierte Fähigkeit (Site-Action) | Muster Personal: `check_fit` u. a.; Open Door: `get_office_info` | fertig, 15 Tests |
 | Netzwerk einer zweiten Adresse nach Zustimmung | Open Door ruft `muster-personal…/muster_personal`, Zustimmungskarte | eingerichtet, lokal geprüft |
-| HTTPS-Hosting, CORS, CSP | `deploy/nginx/`, `deploy/deploy.sh` | auf dem Server, **DNS und HTTPS fehlen noch** |
+| HTTPS-Hosting, CORS, CSP | `deploy/nginx/`, `deploy/deploy.sh` | live: https://opendoor.talara-studios.de und https://muster-personal.talara-studios.de, Zertifikat bis 11.03.2027 (erneuert sich selbst) |
 
 Noch offen:
 
-- [ ] DNS: A-Records `muster-personal` und `opendoor` → 78.47.104.209 (Hetzner konsoleH)
-- [ ] HTTPS: `certbot --nginx -d muster-personal.talara-studios.de -d opendoor.talara-studios.de`
-- [ ] `npm run check:partner:production`
+- [x] DNS: A-Records `muster-personal` und `opendoor` → 78.47.104.209 (Hetzner Console)
+- [x] HTTPS mit certbot
+- [x] `npm run check:partner:production` (beide Richtungen OK)
 - [ ] Ein echtes Gespräch mit eigenem Schlüssel auf Open Door (ukrainisches Beispiel), Screenshots in `screenshots/`
 - [ ] Repo öffentlich stellen: `gh repo edit ziemooo1/open-door-agentic-jobs --visibility public --accept-visibility-change-consequences`
 - [ ] Video unter 2 Minuten, eigene Stimme (Ablauf unten)
