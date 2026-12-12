@@ -1,0 +1,16 @@
+[Unit]
+Description=Site-funded LLM proxy for the Open Door and Muster Personal demo sites
+After=network-online.target
+
+[Service]
+EnvironmentFile=-/etc/llm-proxy.env
+ExecStart=/usr/bin/python3 /opt/llm-proxy/llm_proxy.py
+DynamicUser=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
