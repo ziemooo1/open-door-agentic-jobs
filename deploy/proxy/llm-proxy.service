@@ -4,7 +4,7 @@ After=network-online.target
 
 [Service]
 EnvironmentFile=-/etc/llm-proxy.env
-ExecStart=/usr/bin/python3 /opt/llm-proxy/llm_proxy.py
+ExecStart=/opt/llm-proxy/venv/bin/python /opt/llm-proxy/llm_proxy.py
 DynamicUser=yes
 ProtectSystem=strict
 ProtectHome=yes

@@ -25,6 +25,7 @@ import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
+PROVIDER = os.environ.get("LLM_PROVIDER", "openai").strip().lower()  # openai | anthropic
 UPSTREAM = os.environ.get("LLM_UPSTREAM", "https://api.otari.ai/api/v1").rstrip("/")
 API_KEY = os.environ.get("LLM_API_KEY", "").strip()
 PORT = int(os.environ.get("LLM_PROXY_PORT", "8787"))
@@ -158,6 +159,9 @@ class Handler(BaseHTTPRequestHandler):
             return
 
         payload["max_tokens"] = min(int(payload.get("max_tokens") or MAX_TOKENS), MAX_TOKENS)
+        if PROVIDER == "anthropic":
+            self.claude(payload)
+            return
         request = urllib.request.Request(
             UPSTREAM + "/chat/completions",
             data=json.dumps(payload).encode("utf-8"),
@@ -198,11 +202,72 @@ class Handler(BaseHTTPRequestHandler):
             except (BrokenPipeError, ConnectionResetError):
                 pass
 
+    def claude(self, payload):
+        """Serve the request from Claude through claude_bridge (Anthropic SDK)."""
+        import anthropic
+        import claude_bridge
+        global CLAUDE
+        if CLAUDE is None:
+            CLAUDE = anthropic.Anthropic(api_key=API_KEY, max_retries=1, timeout=120)
+        names = claude_bridge.Names()
+        kwargs = claude_bridge.to_claude(payload, payload["model"], payload["max_tokens"], names)
+        try:
+            if payload.get("stream"):
+                events = CLAUDE.messages.create(stream=True, **kwargs)
+            else:
+                body = json.dumps(claude_bridge.complete_openai(
+                    CLAUDE, kwargs, payload["model"], names)).encode("utf-8")
+        except anthropic.RateLimitError:
+            self.text(429, "The free assistant is busy right now. Try again in a minute.")
+            return
+        except anthropic.APIStatusError as error:
+            print("claude error %s %s" % (error.status_code, getattr(error, "type", "")), flush=True)
+            self.text(502, "The AI provider refused the request (%d). Try again in a moment."
+                      % error.status_code)
+            return
+        except anthropic.APIConnectionError:
+            self.text(502, "The AI provider could not be reached. Try again in a moment.")
+            return
+
+        self.send_response(200)
+        self.cors()
+        if not payload.get("stream"):
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        self.send_header("Content-Type", "text/event-stream")
+        self.send_header("Cache-Control", "no-cache")
+        self.send_header("X-Accel-Buffering", "no")
+        self.send_header("Transfer-Encoding", "chunked")
+        self.end_headers()
+
+        def write(data):
+            self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data))
+            self.wfile.flush()
+        try:
+            claude_bridge.stream_openai(events, payload["model"], names, write)
+        except anthropic.APIError as error:
+            # Mid-stream failure: tell the chat in its own format, then end the stream.
+            print("claude stream error %s" % getattr(error, "type", ""), flush=True)
+            write(b'data: {"error": {"message": "The AI provider stopped answering. Try again."}}\n\n')
+        except (BrokenPipeError, ConnectionResetError):
+            return
+        try:
+            self.wfile.write(b"0\r\n\r\n")
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+
+
+CLAUDE = None
+
 
 def main():
     server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     state = "key set" if API_KEY else "no key, answers 503"
-    print("llm-proxy on 127.0.0.1:%d -> %s (%s)" % (PORT, UPSTREAM, state), flush=True)
+    target = "Claude (Anthropic SDK)" if PROVIDER == "anthropic" else UPSTREAM
+    print("llm-proxy on 127.0.0.1:%d -> %s (%s)" % (PORT, target, state), flush=True)
     server.serve_forever()
 
 

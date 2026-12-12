@@ -6,3 +6,4 @@ node_modules/
 # Earlier prototype (chat assistant "Mia" with its own server). Not part of the submission.
 agent/
 package-lock.json
+__pycache__/

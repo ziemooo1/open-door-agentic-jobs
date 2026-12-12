@@ -18,18 +18,22 @@ afterwards to work locally again.
 ## Site-funded chat (optional)
 
 `proxy/llm_proxy.py` lets visitors chat without their own key: the site's key stays on
-the server and the proxy adds it. Python standard library only.
+the server and the proxy adds it. With `LLM_PROVIDER=anthropic` it serves the chat from
+Claude Haiku 5.5: `proxy/claude_bridge.py` turns the runtime's OpenAI-format requests into
+Messages API calls (Anthropic SDK) and the replies, tool calls included, back again. With
+`LLM_PROVIDER=openai` it forwards to an OpenAI-format router such as Otari.
 
-1. Copy `proxy/llm_proxy.py` to `/opt/llm-proxy/`, `proxy/llm-proxy.service` to
-   `/etc/systemd/system/`, and `proxy/llm-proxy.env.example` to `/etc/llm-proxy.env`
-   (`chmod 600`). Put the provider key in `LLM_API_KEY` there, and set a spending cap on
-   the key at the provider too.
+1. Copy `proxy/llm_proxy.py` and `proxy/claude_bridge.py` to `/opt/llm-proxy/`, create
+   `/opt/llm-proxy/venv` with `python3 -m venv` and `pip install anthropic` in it, copy
+   `proxy/llm-proxy.service` to `/etc/systemd/system/` and `proxy/llm-proxy.env.example`
+   to `/etc/llm-proxy.env` (`chmod 600`). Put the key in `LLM_API_KEY` there, and set a
+   spending limit on the key at the provider too.
 2. `systemctl daemon-reload && systemctl enable --now llm-proxy`
 3. The nginx sites forward `/llm/` to it (see `nginx/*.conf`).
-4. In both `agent-manifest.json` files set `llm_router` to
-   `{"base_url": "https://<site>/llm/v1", "publisher_funded": true, "mock": false,
-   "byok_router": "https://api.otari.ai/api/v1"}`, rebuild and deploy.
+4. `deploy/deploy.sh --funded` points both manifests at `https://<site>/llm/v1` with
+   `publisher_funded: true`, names `claude-haiku-5-5` in both networks, rebuilds and deploys.
+   A visitor who adds their own Otari key still chats on Otari.
 
 Without a key the proxy answers 503 with a short text, so leave step 4 until the key is in.
 Limits: only the network's model, `max_tokens` 1200, 60 requests per IP and 1500 in total
-per day (all in the env file).
+per day (all in the env file). The proxy logs one line per request, never message text.

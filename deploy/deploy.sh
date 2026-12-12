@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 HOST="${DEPLOY_HOST:-talara-server}"
 
-node tools/configure.mjs production
+node tools/configure.mjs production "$@"
 npm test
 
 for pair in "website-a:muster-personal" "website-b:opendoor"; do
