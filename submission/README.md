@@ -17,7 +17,7 @@ Noch offen:
 - [x] `npm run check:partner:production` (beide Richtungen OK)
 - [x] Screenshots der Seiten in `screenshots/` (01–04)
 - [x] Echtes Gespräch live auf Open Door (ukrainisches Beispiel) bis zur Antwort von Muster Personal, Screenshots `05-open-door-ukrainian-answer.jpg` und `06-consent-card.png`; Muster Personal allein ebenfalls geprüft
-- [ ] Repo öffentlich stellen: `gh repo edit ziemooo1/open-door-agentic-jobs --visibility public --accept-visibility-change-consequences`
+- [x] Repo öffentlich: https://github.com/ziemooo1/open-door-agentic-jobs
 - [ ] Video unter 2 Minuten, eigene Stimme (Ablauf unten)
 - [ ] Devpost-Text aus `devpost.md` einfügen
 - [ ] Eintrag in die offizielle Liste (Pull Request auf `docs/agentic_websites.md` im Challenge-Repo)
