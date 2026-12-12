@@ -29,7 +29,7 @@ The same fit check is a plain form on Muster Personal's home page for people who
 - Static sites, the organiser's browser runtime unchanged, agent networks written in HOCON and built with the agentify-website skill (MVP profile 0.3).
 - Muster Personal: one agent with four site actions (`get_job_board`, `search_jobs`, `show_jobs`, `check_fit`). A bridge shares only the three read actions, and only with Open Door's origin.
 - Open Door: two agents (`open_door_assistant` → `profile_builder`), one site action (`get_office_info`), one partner network.
-- BYOK in the browser (Otari or OpenRouter), hosted on nginx with CORS on the public agent files and a strict CSP on the sandbox worker.
+- Free to try: the sites pay for the chat (Claude Haiku 5.5 through a small proxy with per-visitor and daily limits, `publisher_funded` in the manifest); visitors can still bring their own key (Otari or OpenRouter). Hosted on nginx with CORS on the public agent files and a strict CSP on the sandbox worker.
 - 15 Node tests for the fit check and for how both networks fit together.
 
 ## Challenges
@@ -44,4 +44,4 @@ Agent-to-agent calls are most useful where two organisations already want to coo
 More employers publishing a fit check with the same schema, so one counselling site can ask many; a shared vocabulary for licences and German levels; and pilots with real migrant job services.
 
 ## Built with
-JavaScript, HTML, CSS, HOCON, nginx, Open Agentic Web runtime, Otari, OpenRouter
+JavaScript, HTML, CSS, HOCON, Python, nginx, Open Agentic Web runtime, Claude Haiku 5.5 (Anthropic API), Otari, OpenRouter

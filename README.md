@@ -42,7 +42,9 @@ directly.
   (`website-a/js/jobs.js`), never from the model's guesswork. 15 tests cover it.
 - **Private by design:** the partner request never contains personal data, the
   employer's bridge shares read-only actions only, with one named caller origin, and
-  each visitor's AI key stays in their browser (BYOK, Otari or OpenRouter).
+  the site-funded proxy keeps no message text.
+- **Free for visitors:** the hosted sites pay for the chat (Claude Haiku 5.5 through a
+  small proxy with hard limits), so anyone, the jury included, can try it without a key.
 - **Honest limits:** both assistants say what they cannot do (residence permits, legal
   advice, sending applications) and point to a person instead.
 
@@ -52,6 +54,7 @@ directly.
 | --- | --- |
 | Public agent network JSON and manifest | `website-*/agent-manifest.json`, `website-a/muster_personal.network.json`, `website-b/open_door.network.json` |
 | Browser runtime, chat UI, BYOK settings | `website-*/runtime/` (unchanged from the organiser's skill), mounted by `site.js` |
+| Default inference paid by the site (`publisher_funded`) | `llm_router` in both manifests, `deploy/proxy/` (OpenAI-format bridge to Claude, limits per visitor and per day) |
 | Two agents with an internal call | Open Door: `open_door_assistant` → `profile_builder` |
 | Grounded capability (site action) | Muster Personal: `check_fit`, `search_jobs`, `get_job_board`, `show_jobs`; Open Door: `get_office_info` |
 | Named network from a second origin, after approval | Open Door → `https://muster-personal.talara-studios.de/muster_personal`, consent card, `allowed_peers` |
@@ -60,9 +63,13 @@ directly.
 
 ## Data and keys
 
-- Each assistant runs in the visitor's browser and sends the visitor's messages, and the
-  page data it reads to answer them, to the AI provider the visitor picks in "AI model
-  settings". On the hosted sites the key is kept in that site's own browser storage.
+- Each assistant runs in the visitor's browser. On the hosted sites it sends the
+  visitor's messages, and the page data it reads to answer them, to the site's proxy
+  (`/llm/v1`), which adds the site's Claude key on the server and logs one line per
+  request without message text. Limits: only `claude-haiku-5-5`, 1200 output tokens,
+  60 requests per visitor and 1500 in total per day.
+- A visitor can add their own key in "AI model settings" instead (Otari or OpenRouter).
+  Their key is then kept in that site's own browser storage and is never sent to the proxy.
 - Locally, on `localhost` and `127.0.0.1`, the runtime also copies saved setups, keys
   included, into a cookie for any port on that host. That is why the two sites run on
   different host names. Use a key with a low spending limit, and afterwards select
@@ -82,7 +89,8 @@ directly.
 - The request is the anonymous profile from `profile_builder`. Both agents are told never
   to put names, contact details, nationality or residence status in it; the runtime
   does not filter it, so the visitor checks it on the card.
-- Muster Personal's network then runs in the visitor's browser, on the visitor's key, with
+- Muster Personal's network then runs in the visitor's browser, on Open Door's model and
+  router (the site-funded proxy, or the visitor's own key), with
   only the three read actions its bridge shares with Open Door's origin: `check_fit`,
   `search_jobs`, `get_job_board`. A call costs more than the card's token estimate.
 - Nothing is written at the partner. To apply, the visitor opens the job page link and

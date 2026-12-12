@@ -324,7 +324,7 @@ ${fitSection()}
           <h2 id="assistant-heading">Ask ${esc(COMPANY.name)}</h2>
         </div>
         <p>This assistant runs in your browser, on the AI model and key you choose. It searches our open jobs, shows the matches in the list above and knows how to reach our branches.</p>
-        <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+        <p class="assistant-note">Free to use: this demo pays for the AI. Your messages and this page's data go to Anthropic's Claude through our server, which keeps no copy of them; you can use your own key instead in the settings below. You confirm anything that cannot be undone before it happens.</p>
         <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
         <div id="agent-app">
           <div data-ns-slot="header"></div>
@@ -563,7 +563,7 @@ function notesPage() {
         <p>The application form on the job pages sends nothing. Your details stay only in the memory of this browser tab and are gone as soon as you reload or close the page.</p>
         <p>The fit check on the home page runs in your browser. What you tick there is not sent anywhere.</p>
         <h2 id="assistant">The assistant</h2>
-        <p>The assistant on the home page runs in your browser, on the AI provider and key you choose in its settings. Your messages, and the page data the assistant reads to answer them, go to that provider. Your key stays in this browser and is sent only to that provider; on this site it is kept in the browser's local storage until you delete it in the settings.</p>
+        <p>The assistant on the home page runs in your browser. This demo pays for the AI: your messages, and the page data the assistant reads to answer them, go through our server to Anthropic's Claude. Our server keeps no copy of them. If you add your own key in the assistant's settings instead, your messages go to the provider you chose; your key stays in this browser's local storage until you delete it there.</p>
         <p>Other agentic websites may ask this site's assistant about jobs, for example a job counselling site on behalf of a job seeker, after their visitor agrees. Their request runs in their visitor's browser and can only search jobs and run the fit check. It never reaches an application form.</p>
         <p>The site loads no fonts, scripts or images from other servers.</p>
         <h2>For machines</h2>
