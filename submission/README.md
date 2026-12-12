@@ -3,7 +3,8 @@
 | Vorgabe | Wo | Stand |
 | --- | --- | --- |
 | Öffentliche JSON-Datei mit dem Agenten-Netzwerk | `website-a/muster_personal.network.json`, `website-b/open_door.network.json`, jeweils mit `agent-manifest.json` | gebaut, auf dem Server |
-| Laufzeit im Browser, Chat, eigener Schlüssel | `website-*/runtime/`, Abschnitt `#assistant` auf beiden Startseiten | eingebunden, lokal geprüft |
+| Laufzeit im Browser, Chat, eigener Schlüssel | `website-*/runtime/`, Abschnitt `#assistant` auf beiden Startseiten | eingebunden, live geprüft |
+| Chat ohne Schlüssel, von der Seite bezahlt | `deploy/proxy/` (Claude Haiku 5.5), `llm_router` in beiden Manifesten | live, Limit 60 Anfragen pro Besucher und 1500 pro Tag |
 | Zwei Agenten mit internem Aufruf | Open Door: `open_door_assistant` → `profile_builder` | fertig |
 | Fundierte Fähigkeit (Site-Action) | Muster Personal: `check_fit` u. a.; Open Door: `get_office_info` | fertig, 15 Tests |
 | Netzwerk einer zweiten Adresse nach Zustimmung | Open Door ruft `muster-personal…/muster_personal`, Zustimmungskarte | eingerichtet, lokal geprüft |
@@ -15,7 +16,7 @@ Noch offen:
 - [x] HTTPS mit certbot
 - [x] `npm run check:partner:production` (beide Richtungen OK)
 - [x] Screenshots der Seiten in `screenshots/` (01–04)
-- [ ] Ein echtes Gespräch mit eigenem Schlüssel auf Open Door (ukrainisches Beispiel), davon noch Screenshots der Zustimmungskarte und der Antwort
+- [x] Echtes Gespräch live auf Open Door (ukrainisches Beispiel) bis zur Antwort von Muster Personal, Screenshots `05-open-door-ukrainian-answer.jpg` und `06-consent-card.png`; Muster Personal allein ebenfalls geprüft
 - [ ] Repo öffentlich stellen: `gh repo edit ziemooo1/open-door-agentic-jobs --visibility public --accept-visibility-change-consequences`
 - [ ] Video unter 2 Minuten, eigene Stimme (Ablauf unten)
 - [ ] Devpost-Text aus `devpost.md` einfügen
