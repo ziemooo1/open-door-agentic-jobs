@@ -23,7 +23,7 @@
     # The model to use when the visitor picks none in the settings.
     # It is a model on hosted Otari, the default router in agent-manifest.json.
     "llm_config": {
-        "model_name": "alibaba/qwen3.8-flash"
+        "model_name": "claude-haiku-5-5"
     },
 
     # Maximum model/tool round trips per agent invocation (runtime default 12).
